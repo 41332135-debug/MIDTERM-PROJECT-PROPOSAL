@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 導覽列 -->
+    <header>
+        <h1>我的作品集</h1>
+
+        <nav>
+            <a href="#" onclick="showHome(); return false;">首頁</a>
+            <a href="#" onclick="showAbout(); return false;">關於我</a>
+            <a href="#" onclick="showWorks(); return false;">我的作品</a>
+           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=41332135@gcloud.csu.edu.tw">聯絡我</a>
+        </nav>
+    </header>
+
+    <!-- 首頁 -->
+<section id="home">
+
+    <!-- 上方大型輪播圖片 -->
+    <div class="slide-photo">
+        <img id="slide" src="C:\Users\User\Downloads\41332135\檔案\images\0a6c0c7980b2309b.png" alt="展示照片">
+    </div>
+
+    <!-- 下方個人資料與介紹文字 -->
+    <div class="home-bottom">
+
+        <!-- 左邊個人照片 -->
+        <div class="home-left">
+            <div class="photo">
+                <img src="C:\Users\User\Downloads\41332135\檔案\images\799.png" alt="個人照片">
+            </div>
+
+            <h2>你好，我是陳俊合</h2>
+        </div>
+
+        <!-- 個人照片右側文字 -->
+        <div class="home-text">
+            <h2>歡迎來到我的個人作品集網站</h2>
+            <p>這裡將展示我的個人介紹、興趣與作品。</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- 關於我 -->
+<section id="about">
+
+    <div class="about-top">
+        <img src="images/IMG_20261224_210908_560.jpg" alt="關於我的圖片">
+    </div>
+
+    <h2>關於我</h2>
+
+    <!-- 個人介紹 -->
+    <div class="about-row">
+        <div class="about-photo">
+            <img src="images/IMG_20261224_210919_478.jpg" alt="個人介紹圖片">
+        </div>
+
+        <div class="about-text">
+            <h3>本人介紹</h3>
+            <p>你好，鄙人陳俊合。</p>
+            <p> 今年20歲 是個學生 就讀台灣高雄市鳥松區正修科技大學 血型A 於2006年3月28號凌晨3.出生 父親來自台灣 母親來自越南 在五歲的時候失去了母親（還活著） 小學就讀新甲國小 國中就讀鳳甲國中 高中則是樹德家商 並擔任校區衛生組大隊長過 主持過十次大型活動維持秩序的事跡 曾經失去過右腳大拇指指甲 闌尾已切除</p>
+        </div>
+    </div>
+
+    <!-- 我的興趣 -->
+    <div class="about-row">
+        <div class="about-text">
+            <h3>我的興趣</h3>
+            <p>熱愛畫圖 剪輯 遊戲 。</p>
+        </div>
+
+        <div class="about-photo">
+            <img src="images/IMG_20261224_210927_252.jpg" alt="興趣圖片">
+        </div>
+    </div>
+
+    <!-- 我的技能 -->
+    <div class="about-skill">
+        <h3>我的技能</h3>
+        <p>擅長剪輯 繪圖</p>
+    </div>
+
+</section>
+    
+    <!-- 我的作品 -->
+<section id="works">
+    <h2>個人作品展示區域</h2>
+
+    <div class="work-gallery">
+
+        <!-- 上方大型圖片 -->
+        <div class="work-main">
+            <img src="images/U.33.png" alt="作品一">
+        </div>
+
+        <!-- 下方作品圖片 -->
+        <div class="work-item">
+            <img src="images/RGDH.png" alt="作品二">
+        </div>
+
+        <div class="work-item">
+            <img src="images/55405ac062fea3ca.png" alt="作品三">
+        </div>
+
+        <div class="work-item">
+            <img src="images/787-2.png" alt="作品四">
+        </div>
+
+        <div class="work-item">
+            <img src="images/333.png" alt="作品五">
+        </div>
+
+        <div class="work-item">
+            <img src="images/7b7edd9c230d68b5.png" alt="作品六">
+        </div>
+
+        <div class="work-item">
+            <img src="images/0a6c0c7980b2309b.png" alt="作品七">
+        </div>
+
+    </div>
+</section>
+    <!-- 聯絡我 -->
+    <section id="contact">
+        <h2>聯絡我</h2>
+        <p>Email：example@gmail.com</p>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>© 41332135陳俊合作品集</p>
+    </footer>
+
+    
+
+<script>
+    // 顯示首頁
+    function showHome() {
+        document.getElementById("home").style.display = "flex";
+        document.getElementById("about").style.display = "none";
+        document.getElementById("works").style.display = "none";
+        document.getElementById("contact").style.display = "none";
+    }
+
+    // 顯示關於我
+    function showAbout() {
+        document.getElementById("home").style.display = "none";
+        document.getElementById("about").style.display = "block";
+        document.getElementById("works").style.display = "none";
+        document.getElementById("contact").style.display = "none";
+    }
+
+    // 顯示我的作品
+    function showWorks() {
+        document.getElementById("home").style.display = "none";
+        document.getElementById("about").style.display = "none";
+        document.getElementById("works").style.display = "block";
+        document.getElementById("contact").style.display = "none";
+    }
+    // 網頁開啟時先顯示首頁
+    showHome();
+
+    // 自動更換照片
+var photos = [
+    "images/333.png",
+    "images/787-2.png",
+    "images/U.33.png",
+    "images/RGDH.png",
+   "images/787-2.png" ,
+   "images/55405ac062fea3ca.png",
+   "images/7b7edd9c230d68b5.png",
+   "images/0a6c0c7980b2309b.png"
+];
+
+var number = 0;
+
+function changePhoto() {
+
+    number++;
+
+    if (number >= photos.length) {
+        number = 0;
+    }
+
+    document.getElementById("slide").src = photos[number];
+
+}
+// 每隔5秒更換一次照片
+setInterval(changePhoto, 5000);
+</script>
+
+</body>
+</html>
